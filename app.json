@@ -1,8 +1,66 @@
 {
-  "name": "neamuri",
+  "schema": 1,
   "slug": "neamuri",
+  "name": "NEAMURI — Kinship engine: from a family-tree path to the right relative term, in many languages; works on top of GEDCOM parsers",
   "version": "0.1.0-alpha.1",
   "updated": "2026-11-22",
-  "repository": "https://github.com/chiuta/neamuri",
-  "url": "https://neamuri.chiuta.ro/"
+  "description": "Kinship engine: from a family-tree path to the right relative term, in many languages; works on top of GEDCOM parsers",
+  "egress": [],
+  "permissions": [
+    "clipboard",
+    "localStorage"
+  ],
+  "storageKeys": [],
+  "sizeBytes": 247496,
+  "sha256": "3335210862447d8b5298cb156af0cbbba643fa94c8ac7f5b3f9e06f76736c845",
+  "csp": {
+    "present": true,
+    "directives": {
+      "default-src": "'none'",
+      "script-src": "sha256×4",
+      "style-src": "sha256×2",
+      "img-src": "data:",
+      "base-uri": "'none'",
+      "form-action": "'none'",
+      "upgrade-insecure-requests": "''"
+    },
+    "scriptInline": "hash",
+    "connect": "'none'"
+  },
+  "features": {
+    "export": false,
+    "import": false,
+    "i18n": [
+      "ro",
+      "en",
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
+    "pwa": {
+      "manifest": false,
+      "serviceWorker": false
+    },
+    "modules": [
+      "core",
+      "store",
+      "view",
+      "a11y",
+      "share"
+    ]
+  },
+  "kit": {
+    "version": "1.8.3",
+    "modules": [
+      "core",
+      "store",
+      "view",
+      "a11y",
+      "share"
+    ]
+  },
+  "selfSerializing": false
 }
