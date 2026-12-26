@@ -1,3 +1,5 @@
+mod update;
+
 use neamuri_core::{Sex, classify, parse_step, term};
 
 fn main() {
@@ -5,6 +7,9 @@ fn main() {
     if args.first().map(String::as_str) == Some("--version") {
         println!("neamuri {}", env!("CARGO_PKG_VERSION"));
         return;
+    }
+    if args == ["check-update"] {
+        std::process::exit(update::run());
     }
     // neamuri term LANG male|female STEP...
     if args.len() >= 3 && args[0] == "term" {
@@ -28,6 +33,6 @@ fn main() {
 }
 
 fn usage() {
-    eprintln!("usage: neamuri term LANG male|female STEP... | --version");
+    eprintln!("usage: neamuri term LANG male|female STEP... | check-update | --version");
     std::process::exit(2);
 }
