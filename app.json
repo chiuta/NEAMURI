@@ -11,8 +11,8 @@
     "localStorage"
   ],
   "storageKeys": [],
-  "sizeBytes": 279525,
-  "sha256": "8d716ebc0bb94da31937bc4e4b587a9d9d2b70375f13a92f3170cef1d710d89a",
+  "sizeBytes": 282001,
+  "sha256": "97bb4d36e3dfc4a9ab38ac7481655515c117c1e46a0fcad2a303ad3f31281b88",
   "csp": {
     "present": true,
     "directives": {
@@ -54,7 +54,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
@@ -75,7 +75,5 @@
     "date": "2026-12-18",
     "tool": "Lighthouse 12.8.2",
     "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
-  },
-  "repository": null,
-  "url": "https://neamuri.chiuta.ro/"
+  }
 }
